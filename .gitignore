@@ -1,0 +1,13 @@
+# Copyrighted game assets from Blood (1997) — extract from your own legally owned copy
+
+# life leech sprite data (converted from Blood game sprites)
+life_leach_pomodoro/sprites.h
+
+# Audio files (extracted from Blood game sounds)
+data/*.wav
+data/*.WAV
+
+# Build artifacts
+*.bin
+build/
+.arduino/
