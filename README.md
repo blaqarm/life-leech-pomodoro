@@ -6,6 +6,11 @@ The skull on the staff animates while you work. When the timer runs out, the dea
 
 ![Life Leech Pomodoro](lifeleechpomodoro.png)
 
+## Demo
+
+[![Life Leech Pomodoro Demo](https://img.youtube.com/vi/psGICdMZLWc/hqdefault.jpg)](https://youtube.com/shorts/psGICdMZLWc)
+_Click to watch the demo on YouTube_
+
 ## How It Works
 
 - Press **Start** — timer begins, Life Leech skull animates on the TFT display, start sound plays
